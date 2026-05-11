@@ -1,0 +1,15 @@
+{
+  "name": "hookinstall-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Install versioned git hooks into .git/hooks with mode bits set.",
+  "author": "Michal Lewandowski",
+  "license": "MIT",
+  "bin": {
+    "hookinstall": "src/cli.ts"
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types --test tests/"
+  }
+}
